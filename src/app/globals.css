@@ -1,26 +1,332 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Comic+Neue:wght@400;700&display=swap");
+
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --zero-pink: #e22256;
+  --zero-purple: #55247a;
+  --zero-orange: #f06b3a;
+  --zero-milk-primary: #fffcf8;
+  --zero-milk-secondary: #fef9f3;
+  --zero-milk-accent: #fdf6ee;
+  --zero-milk-dark: #f9f1e6;
+  --zero-milk-soft: #fcf9f5;
+
+  --zero-text-milk: #5d4037;
+  --zero-text-soft: #795548;
+
+  --zero-dark: #1a1a2e;
+  --zero-light: #f8f9fa;
+  --zero-white: #ffffff;
+  --zero-gray: #f1f3f4;
+  --zero-success: #10b981;
+  --zero-warning: #f59e0b;
+  --zero-error: #ef4444;
+
+  --font-heading:
+    "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-body: "Comic Neue", "Segoe UI Emoji", "Apple Color Emoji", sans-serif;
+
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+
+  --radius-sm: 0.5rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.5rem;
+  --radius-full: 9999px;
+
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.1);
+  --shadow-glow: 0 0 20px rgba(226, 34, 86, 0.2);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--zero-text-milk);
+  background-color: var(--zero-milk-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  line-height: 1.3;
+  margin-bottom: var(--space-md);
+  color: var(--zero-dark);
+}
+
+h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+h2 {
+  font-size: 2.25rem;
+  font-weight: 600;
+}
+
+h3 {
+  font-size: 1.75rem;
+}
+
+h4 {
+  font-size: 1.5rem;
+}
+
+h5 {
+  font-size: 1.25rem;
+}
+
+h6 {
+  font-size: 1.125rem;
+}
+
+p {
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  line-height: 1.7;
+  margin-bottom: var(--space-md);
+  color: var(--zero-text-soft);
+}
+
+small,
+.text-sm {
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.text-lg {
+  font-size: 1.25rem;
+  line-height: 1.7;
+}
+
+a {
+  color: var(--zero-pink);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--zero-orange);
+  text-decoration: underline;
+}
+
+.heading-gradient {
+  background: linear-gradient(
+    135deg,
+    var(--zero-pink) 0%,
+    var(--zero-orange) 100%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.heading-playful {
+  font-family: var(--font-body);
+  font-weight: 700;
+  position: relative;
+  display: inline-block;
+}
+
+.heading-playful::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 60%;
+  height: 4px;
+  background: linear-gradient(90deg, var(--zero-pink), var(--zero-orange));
+  border-radius: 2px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  gap: 0.5rem;
+}
+
+.btn-primary {
+  background: linear-gradient(
+    135deg,
+    var(--zero-pink) 0%,
+    var(--zero-orange) 100%
+  );
+  color: var(--zero-white);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-glow);
+}
+
+.btn-secondary {
+  background: linear-gradient(
+    135deg,
+    var(--zero-purple) 0%,
+    var(--zero-pink) 100%
+  );
+  color: var(--zero-white);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid var(--zero-pink);
+  color: var(--zero-pink);
+}
+
+.btn-outline:hover {
+  background: var(--zero-pink);
+  color: var(--zero-white);
+}
+
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 var(--space-lg);
+}
+
+.baby-badge {
+  font-family: var(--font-body);
+  font-weight: 700;
+  background: linear-gradient(135deg, #ff9ed8 0%, #ffc9e6 100%);
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-full);
+  display: inline-block;
+  font-size: 0.875rem;
+}
+
+.pillow-box {
+  background: white;
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  box-shadow: var(--shadow-md);
+  border: 2px solid #ffe4ec;
+}
+
+input,
+textarea,
+select {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  padding: 0.75rem;
+  border: 2px solid #e5e7eb;
+  border-radius: var(--radius-sm);
+  transition: border-color 0.2s ease;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: var(--zero-pink);
+  box-shadow: 0 0 0 3px rgba(226, 34, 86, 0.1);
+}
+
+.text-pink {
+  color: var(--zero-pink);
+}
+.text-purple {
+  color: var(--zero-purple);
+}
+.text-orange {
+  color: var(--zero-orange);
+}
+
+.bg-pink {
+  background-color: var(--zero-pink);
+}
+.bg-purple {
+  background-color: var(--zero-purple);
+}
+.bg-orange {
+  background-color: var(--zero-orange);
+}
+
+.font-heading {
+  font-family: var(--font-heading);
+}
+.font-body {
+  font-family: var(--font-body);
+}
+
+@keyframes gentleBounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+.playful-bounce {
+  animation: gentleBounce 2s infinite ease-in-out;
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2.25rem;
+  }
+  h2 {
+    font-size: 1.875rem;
+  }
+  h3 {
+    font-size: 1.5rem;
+  }
+  h4 {
+    font-size: 1.25rem;
+  }
+  p {
+    font-size: 1rem;
+  }
+
+  .container {
+    padding: 0 var(--space-md);
+  }
+}
+
+@media print {
+  body {
+    font-size: 12pt;
+    line-height: 1.4;
+  }
+
+  .btn {
+    display: none;
+  }
 }

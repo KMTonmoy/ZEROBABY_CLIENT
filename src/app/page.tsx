@@ -1,65 +1,13 @@
-import Image from "next/image";
+import React from 'react'
 
-export default function Home() {
+const page = () => {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
+    <div>
+      <h1>This Is ZeroBaby</h1>
+      <span>zero</span>
+      <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Perferendis ipsam odio iusto, porro dolores nesciunt quibusdam quasi voluptatum laudantium recusandae distinctio animi fuga debitis libero inventore perspiciatis numquam vitae similique ipsum qui rerum omnis eum dolorem iure! Eum alias quas odit nesciunt tempore tempora exercitationem veniam laborum iste ea rerum, debitis voluptatum cumque blanditiis? Laboriosam fugiat repellendus accusamus vitae, praesentium doloremque aut explicabo quam, iste similique maiores aliquam obcaecati atque autem magnam delectus, excepturi provident. Et, ab. Perspiciatis tempora a facilis recusandae error necessitatibus ducimus consectetur totam similique quas sit, alias quod natus ipsa excepturi, omnis suscipit sunt debitis? Error aut cumque ab voluptate odit esse iusto earum cupiditate quis labore asperiores sapiente deleniti recusandae minus autem maiores harum, similique, possimus commodi consequatur beatae dolore eaque dolorem excepturi. Sequi nulla quo non voluptatem molestiae in facilis. Illum nobis, cupiditate, obcaecati necessitatibus dolore praesentium modi sint dolores ducimus neque molestias aut iste incidunt quod illo, rerum minus? Assumenda quia facilis repudiandae et dolorem, culpa architecto ullam consequatur ratione maxime est at repellendus sequi nam sint molestiae, officia, animi atque fuga molestias eveniet. Perferendis, inventore dicta. Dicta perspiciatis aspernatur consectetur libero quod quae mollitia assumenda et quos ad doloremque nemo porro fuga eum labore cum sint, numquam adipisci necessitatibus ea perferendis. Sequi eveniet facilis velit possimus, obcaecati modi exercitationem soluta quasi aut temporibus non distinctio hic repellat illo, ab magnam! Praesentium explicabo, architecto esse quo sequi debitis, ut nulla modi blanditiis ipsam porro saepe qui! Incidunt atque facere, aspernatur reiciendis iste nisi fugit sed quo suscipit repudiandae, enim aut nulla quaerat, voluptatem a? Quo aut officia minus hic voluptatem quisquam totam delectus. Nemo laborum rerum provident esse, exercitationem quos at distinctio totam officia qui, quas voluptate? A numquam doloremque aut reprehenderit natus repellat qui totam autem cum, ullam sequi distinctio quaerat asperiores! Exercitationem doloribus aspernatur non vitae architecto. Hic obcaecati commodi sint debitis deleniti voluptatibus perspiciatis assumenda fuga sapiente voluptates explicabo nobis deserunt nihil impedit rem quis nostrum rerum, totam at corrupti? Sint necessitatibus reiciendis pariatur delectus reprehenderit minima quisquam fuga excepturi perspiciatis ducimus? Corrupti non eaque numquam maiores, cupiditate sed at facilis modi libero suscipit hic, voluptates fugiat voluptatem consectetur illum enim. Quasi ipsa possimus totam rem, adipisci numquam. Aspernatur magnam fugiat, repellat laboriosam veniam eius nihil consectetur optio atque impedit velit, recusandae architecto, delectus nulla praesentium. Enim cupiditate odit laborum ipsum reiciendis minima laudantium veniam exercitationem! Repudiandae libero, similique officiis nam suscipit ratione nisi magni quas, velit cum totam quae ea numquam nemo rerum, modi corporis! Similique nisi facere totam, minima quaerat inventore nihil voluptatum quasi eius cupiditate laborum adipisci ea voluptate tempora perferendis, pariatur blanditiis? Iure expedita cumque explicabo molestiae excepturi. Natus aperiam tempora assumenda necessitatibus expedita pariatur quam veritatis ut quasi! Provident possimus reiciendis saepe amet eum! Eveniet, repellat, rerum explicabo voluptate libero qui labore beatae magnam deleniti aspernatur delectus, sequi nihil quae repudiandae a esse cupiditate et porro officia recusandae cumque aperiam atque odit! A, dolorem vero sapiente fugit pariatur eius mollitia recusandae. Velit ipsam fugit commodi.</p>
     </div>
-  );
+  )
 }
+
+export default page
